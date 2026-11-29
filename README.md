@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="The Inevitable · Early Concept Site project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Interactive manifesto reimagined as a paper timeline wheel" width="220">
 </p>
 
 <h1 align="center">The Inevitable · Early Concept Site</h1>
